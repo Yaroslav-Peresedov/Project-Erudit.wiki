@@ -1,1 +1,2 @@
 15.04 Добавлена use-case диаграмма, отображающая действия пользователя. Просмотреть диаграмму: https://drive.google.com/file/d/1lx8s2HTjCnfuINcP8CKXobRsA7-6vKj3/view?usp=sharing
+17.04 Добавлена диаграмма структуры репозитория, отображающая порядок, в котором участники команды вносят изменения и выполняют коммиты. Просмотреть диаграмму: https://drive.google.com/file/d/1kzHeg-v81kfF0zoYEc2nkW_9hXBWFqzN/view?usp=sharing
